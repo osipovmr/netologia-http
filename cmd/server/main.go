@@ -17,7 +17,8 @@ func main() {
 
 	r := mux.NewRouter()
 	r.Use(middleware.LogRequest)
-
+	// healthcheck
+	r.HandleFunc("/health", h.HealthCheck).Methods(http.MethodGet)
 	r.HandleFunc("/tasks", h.GetTasks).Methods(http.MethodGet)
 	r.HandleFunc("/tasks", h.CreateTask).Methods(http.MethodPost)
 
