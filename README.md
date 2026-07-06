@@ -258,8 +258,4 @@ console.log("Collection taskUuid:", pm.collectionVariables.get("taskUuid"));
 └── go.mod
 ```
 
-(Структура подобна типичным Go REST-примерам для todo API. [web:158][web:159])
-
 ---
-
-Если хочешь, могу дописать секцию «Development» (linting, тесты, как запускать 
